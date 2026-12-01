@@ -15,12 +15,12 @@ ZiyanSu,
 4. How do listing prices vary across major cities?
 
 ## Large Dataset Notice
-airbnb.db, listings.csv and reviews.csv are too big for GitHub.
+airbnb.db and listings.csv are too big for GitHub.
 Download data here:
-[PASTE YOUR GOOGLE DRIVE LINK HERE]
+https://drive.google.com/drive/folders/1fABwk1nxeikQXrmpfQ5j_3wV3pf6PDgn?usp=drive_link
 
 ## Task Division
-- Member 1: 01_collect_data.py — Import CSV to SQLite, create airbnb.db, basic SQL test
-- Member 2: 02_clean_data.ipynb — Data cleaning, filter outliers, prepare data for ANOVA and regression
-- Member 3: 03_analysis_visualization.ipynb — Visualization, ANOVA, linear regression & hypothesis testing
-- Member 4: Final report & README polish — Write interpretation, discussion, conclusion, submit PDF
+- Member 1: 01_collect_data.py – Download California Airbnb dataset, import CSV into SQLite (airbnb.db), run SQL validation queries. This database serves as the shared source for cleaning, analysis and visualization.
+- Member 2: 02_clean_data.ipynb – Handle missing values, fix invalid price entries (price = 0), adjust data types, produce clean dataset for Member 3 & 4.
+- Member 3: 03_statistics.ipynb – Calculate descriptive statistics, perform one-way ANOVA and simple linear regression, interpret p-values, assumptions and findings.
+- Member 4: 04_visualization.ipynb & Final Report – Create boxplot, scatter plot and neighbourhood map; write abstract, intro, hypotheses, summary and references; compile report, export PDF and manage GitHub repo.
