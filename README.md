@@ -11,8 +11,9 @@ ZiyanSu,
 - Null hypothesis (H₀): The slope for bedroom count = 0; bedroom number has no linear relationship with price.
 - Alternative hypothesis (H₁): The slope ≠ 0; bedroom number has a significant linear relationship with price.
 
-3. Where are Airbnb listings concentrated in California?
-4. How do listing prices vary across major cities?
+3. Where are airbnb listings concentrated in LA?
+4. How do listing prices vary across different neighborhoods in LA?
+
 
 ## Large Dataset Notice
 airbnb.db and listings.csv are too big for GitHub.
