@@ -1,3 +1,10 @@
+"""
+Data Source: Inside Airbnb
+Website: https://insideairbnb.com/get-the-data/
+The listing CSV file is a publicly available dataset downloaded manually from the official website.
+This script imports the downloaded CSV file into a local SQLite database airbnb.db,
+and runs simple SQL queries to verify the database.
+"""
 # 01_collect_data.py
 # Load Los Angeles Airbnb raw CSV data into SQLite database
 import pandas as pd
