@@ -28,6 +28,11 @@ CREATE TABLE IF NOT EXISTS listings (
     accommodates INTEGER,
     review_scores_rating REAL,
     amenities TEXT,
+    bedrooms INTEGER,
+    neighbourhood_cleansed TEXT,
+    neighbourhood_group_cleansed TEXT,
+    scrape_id TEXT,
+    last_scraped TEXT,
     FOREIGN KEY (host_id) REFERENCES hosts(host_id)
 );
 '''
@@ -74,8 +79,13 @@ df_neighbourhoods = pd.read_csv("data/raw/neighbourhoods.csv", low_memory=False)
 # Extract host information from listings (LA does not have separate host file)
 df_hosts = df_listings_all[["host_id", "host_name", "host_since", "host_is_superhost"]].drop_duplicates()
 
-# Select only needed columns for listings to reduce file size
-df_listings = df_listings_all[["id","host_id","name","price","neighbourhood","latitude","longitude","room_type","accommodates","review_scores_rating","amenities"]]
+# Select only needed columns for listings to reduce file size (added the 5 new columns)
+df_listings = df_listings_all[[
+    "id","host_id","name","price","neighbourhood","latitude","longitude",
+    "room_type","accommodates","review_scores_rating","amenities",
+    "bedrooms","neighbourhood_cleansed","neighbourhood_group_cleansed",
+    "scrape_id","last_scraped"
+]]
 
 # 4. Write data into SQLite tables
 df_listings.to_sql("listings", conn, if_exists="replace", index=False)
@@ -90,7 +100,7 @@ print("\n=== Room type count ===")
 print(test1)
 
 test2 = pd.read_sql("""
-SELECT l.id, l.price, l.room_type, h.host_name, h.host_is_superhost
+SELECT l.id, l.price, l.room_type, l.bedrooms, l.neighbourhood_cleansed, h.host_name, h.host_is_superhost
 FROM listings l
 JOIN hosts h ON l.host_id = h.host_id
 LIMIT 10;
@@ -100,4 +110,3 @@ print(test2)
 
 conn.close()
 print("\n✅ Task finished. Database connection closed.")
-
