@@ -22,6 +22,6 @@ https://drive.google.com/drive/folders/1fABwk1nxeikQXrmpfQ5j_3wV3pf6PDgn?usp=dri
 
 ## Task Division
 - Member 1: 01_collect_data.py – Download California Airbnb dataset, import CSV into SQLite (airbnb.db), run SQL validation queries. This database serves as the shared source for cleaning, analysis and visualization.
-- Member 2: 02_clean_data.ipynb – Handle missing values, fix invalid price entries (price = 0), adjust data types, produce clean dataset for Member 3 & 4.
+- Member 2: 02_clean_data.ipynb – Remove invalid price entries (price = 0 or negative), adjust data types, retain natural missing values in price and review scores. Export cleaned CSV files for Member 3 & 4.
 - Member 3: 03_statistics.ipynb – Calculate descriptive statistics, perform one-way ANOVA and simple linear regression, interpret p-values, assumptions and findings.
 - Member 4: 04_visualization.ipynb & Final Report – Create boxplot, scatter plot and neighbourhood map; write abstract, intro, hypotheses, summary and references; compile report, export PDF and manage GitHub repo.
