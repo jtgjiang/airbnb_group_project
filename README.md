@@ -1,6 +1,5 @@
 # STA141B Group Project: An Analysis of Airbnb Listing Prices in Los Angeles 
-Group Members:
-ZiyanSu, 
+Group Members:Ziyan Su, Donglai Liu, Tianyang Jiang, Zhuyue Chen
 
 ## Research Questions & Hypothesis Tests
 1. Is there a significant price difference between entire-home rentals and private-room rentals? (One-way ANOVA)
@@ -22,6 +21,6 @@ https://drive.google.com/drive/folders/1fABwk1nxeikQXrmpfQ5j_3wV3pf6PDgn?usp=dri
 
 ## Task Division
 1. Data Acquisition and Processing — Ziyan Su: Write the abstract, intro. Download the California Airbnb dataset, import the raw CSV files into an SQLite database (airbnb.db), and run validation SQL queries to confirm the database loads correctly. This database is the shared data source for all later cleaning, analysis, and visualization. 
-2. Data Cleaning — Member 2: Remove invalid price entries (price = 0 or negative), adjust data types, retain natural missing values in price and review scores. Export cleaned CSV files for Member 3 & 4. 
-3. Statistical Analysis — Member 3: Compute descriptive statistics, conduct one-way ANOVA to compare entire-home vs. private-room prices, run simple linear regression of price on bedroom count, and interpret p-values, test assumptions, and results.
-4. Data Visualization and Report Writing — Member 4: Create the boxplot, scatter plot, and neighbourhood distribution map; write the hypotheses, summary, and references; integrate all sections, export the final PDF, and maintain the GitHub repository.
+2. Data Cleaning — Donglai Liu: Remove invalid price entries (price = 0 or negative), adjust data types, retain natural missing values in price and review scores. Export cleaned CSV files for Member 3 & 4. 
+3. Statistical Analysis — Tianyang Jiang: Compute descriptive statistics, conduct one-way ANOVA to compare entire-home vs. private-room prices, run simple linear regression of price on bedroom count, and interpret p-values, test assumptions, and results.
+4. Data Visualization and Report Writing — Zhuyue Chen: Create the boxplot, scatter plot, and neighbourhood distribution map; write the hypotheses, summary, and references; integrate all sections, export the final PDF, and maintain the GitHub repository.
