@@ -10,8 +10,8 @@ Group Members:Ziyan Su, Donglai Liu, Tianyang Jiang, Zhuyue Chen
 - Null hypothesis (H₀): The slope for bedroom count = 0; bedroom number has no linear relationship with price.
 - Alternative hypothesis (H₁): The slope ≠ 0; bedroom number has a significant linear relationship with price.
 
-3. Where are airbnb listings concentrated in LA?
-4. How do listing prices vary across different neighborhoods in LA?
+3. How is listing price distributed for Los Angeles Airbnb properties with different bedroom counts? 
+4. What areas of Los Angeles have the highest concentration of Airbnb rental listings? 
 
 
 ## Large Dataset Notice
